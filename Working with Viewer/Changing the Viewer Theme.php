@@ -6,6 +6,7 @@ use Stimulsoft\Viewer\Enums\StiViewerTheme;
 use Stimulsoft\Viewer\StiViewer;
 
 
+
 // Creating a viewer object and set the necessary javascript options
 $viewer = new StiViewer();
 $viewer->javascript->relativePath = '../';
